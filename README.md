@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://YOUR-LOGO-URL-HERE" alt="Votato Logo" width="250"/>
+  <img src="logo.jpeg" alt="Votato Logo" width="250"/>
 </p>
 <h3 align="center">Turn VALORANT into Potato Graphics / Play-Doh Mode.</h3>
 <p align="center">
